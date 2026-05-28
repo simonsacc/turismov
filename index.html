@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Venezuela Tu Destino - Descubre la Tierra de Gracia</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&amp;family=Manrope:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<!-- Icons -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-high": "#eae8e5",
+                    "on-primary-container": "#003531",
+                    "on-primary-fixed": "#00201e",
+                    "on-secondary-fixed-variant": "#0e5138",
+                    "on-secondary-container": "#316e52",
+                    "surface-container-low": "#f6f3f0",
+                    "on-secondary-fixed": "#002114",
+                    "inverse-primary": "#59dacf",
+                    "background": "#fcf9f6",
+                    "primary-fixed": "#79f7eb",
+                    "tertiary-fixed": "#ffdbc9",
+                    "outline": "#6c7a78",
+                    "secondary-fixed-dim": "#95d4b3",
+                    "outline-variant": "#bbc9c7",
+                    "on-surface-variant": "#3c4947",
+                    "tertiary": "#9b4500",
+                    "on-background": "#1c1c1a",
+                    "primary-fixed-dim": "#59dacf",
+                    "tertiary-container": "#e5782f",
+                    "surface-container": "#f0edea",
+                    "surface-tint": "#006a64",
+                    "secondary": "#2c694e",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "on-surface": "#1c1c1a",
+                    "on-error-container": "#93000a",
+                    "surface-variant": "#e5e2df",
+                    "surface-container-highest": "#e5e2df",
+                    "primary": "#006a64",
+                    "error-container": "#ffdad6",
+                    "primary-container": "#00a89e",
+                    "inverse-on-surface": "#f3f0ed",
+                    "inverse-surface": "#31302f",
+                    "secondary-fixed": "#b1f0ce",
+                    "tertiary-fixed-dim": "#ffb68d",
+                    "surface-bright": "#fcf9f6",
+                    "on-tertiary": "#ffffff",
+                    "surface-dim": "#dcdad7",
+                    "surface": "#fcf9f6",
+                    "on-tertiary-container": "#502000",
+                    "on-error": "#ffffff",
+                    "on-tertiary-fixed-variant": "#763300",
+                    "on-secondary": "#ffffff",
+                    "error": "#ba1a1a",
+                    "secondary-container": "#aeeecb",
+                    "on-primary-fixed-variant": "#00504b",
+                    "on-tertiary-fixed": "#331200"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "container-max": "1280px",
+                    "margin-mobile": "20px",
+                    "gutter": "24px",
+                    "margin-desktop": "64px",
+                    "base": "8px"
+            },
+            "fontFamily": {
+                    "display-md": ["Plus Jakarta Sans"],
+                    "body-md": ["Manrope"],
+                    "headline-lg-mobile": ["Plus Jakarta Sans"],
+                    "label-md": ["Manrope"],
+                    "body-lg": ["Manrope"],
+                    "headline-lg": ["Plus Jakarta Sans"],
+                    "display-lg": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                    "display-md": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                    "label-md": ["14px", {"lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                    "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-xl border-b border-white/10 shadow-sm transition-all duration-300 ease-in-out">
+<div class="flex justify-between items-center px-margin-desktop max-w-container-max mx-auto h-20">
+<div class="font-display-md text-display-md font-bold tracking-tighter text-primary dark:text-primary-fixed-dim">VENEZUELA</div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="font-body-md text-body-md text-primary dark:text-primary-fixed-dim border-b-2 border-primary dark:border-primary-fixed-dim pb-1" href="#">Destinations</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Experiences</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Plan Your Trip</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">About</a>
+</div>
+<div class="flex items-center space-x-6">
+<div class="hidden lg:flex items-center bg-surface-container rounded-full px-4 py-2 border border-outline-variant/30">
+<span class="material-symbols-outlined text-on-surface-variant mr-2">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-body-md w-32" placeholder="Search..." type="text"/>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2.5 rounded-full font-label-md text-label-md hover:opacity-80 transition-opacity">Book Now</button>
+</div>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative h-screen w-full flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" data-alt="A breathtaking, cinematic long shot of Angel Falls (Salto Ángel) in Venezuela, with the majestic water cascading down the ancient Auyán-tepui cliff into a lush tropical jungle below. The scene is bathed in the warm, golden light of late afternoon, creating soft shadows and a mystical atmosphere. The color palette features deep jungle greens and vibrant tropical blues, reflecting a premium and awe-inspiring travel aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFz9a6HlfF7dzeqUDyetK_vsMkHYkFUV3qOkKHV5o4oPCvXLsCi9lYxvGbNe4HGQLVgVN9jfRcAEZz-8qCF6rM73XFtregCtO3iP2w5_gq9fin7yDRJ_ZhQnvZSKhg7XR-vKF21OkKMQi-xGFoGnsHAxOJgZvBTOcHFyZ2VreDzuYNFw8cZYEE7-i3K0NMWPmn3JzrVPuGoHVYM5K-6TkoYXrsO-h5ZoILPdJEJ2_mCQav4cuLs-_6WMRsaTIbKiwqVceSNi5jtpE"/>
+<div class="absolute inset-0 bg-gradient-to-r from-black/60 to-transparent"></div>
+</div>
+<div class="relative z-10 px-margin-desktop max-w-container-max mx-auto w-full">
+<div class="max-w-2xl text-white">
+<span class="inline-block py-1 px-3 rounded-full bg-primary/20 backdrop-blur-md border border-white/20 font-label-md text-label-md mb-6 uppercase tracking-widest text-primary-fixed">Venezuela Tu Destino</span>
+<h1 class="font-display-lg text-display-lg mb-8 leading-tight">Descubre la <br/><span class="text-primary-fixed">Tierra de Gracia</span></h1>
+<p class="font-body-lg text-body-lg mb-10 opacity-90 leading-relaxed max-w-lg">Sumérgete en la majestuosidad de los paisajes más antiguos del planeta, desde tepuyes ancestrales hasta costas de cristal.</p>
+<button class="bg-primary text-on-primary px-10 py-4 rounded-full font-label-md text-label-md flex items-center gap-2 hover:scale-105 transition-transform">
+                        Explorar Destinos
+                        <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce opacity-50">
+<span class="material-symbols-outlined text-white text-4xl">keyboard_arrow_down</span>
+</div>
+</section>
+<!-- Featured Destinations -->
+<section class="py-24 bg-background px-margin-desktop">
+<div class="max-w-container-max mx-auto">
+<div class="flex justify-between items-end mb-16">
+<div class="max-w-xl">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">Destinos Destacados</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Explora una selección curada de los tesoros naturales más impactantes de nuestra geografía.</p>
+</div>
+<button class="text-primary font-label-md text-label-md flex items-center gap-2 border-b-2 border-primary pb-1 hover:gap-4 transition-all">
+                        Ver todos los destinos <span class="material-symbols-outlined">east</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Los Roques -->
+<div class="group cursor-pointer rounded-xl overflow-hidden bg-white shadow-[0px_4px_20px_rgba(0,106,100,0.04)] hover:shadow-[0px_10px_30px_rgba(0,106,100,0.1)] transition-all duration-300">
+<div class="aspect-[16/10] overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A premium aerial view of Los Roques archipelago in Venezuela, showcasing crystal-clear turquoise waters and pristine white sand islands. The lighting is bright and summery, with the midday sun illuminating the coral reefs beneath the surface. The aesthetic is clean, luxurious, and minimalist, emphasizing the vibrant Caribbean color palette of aquamarine and brilliant whites." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAm1P13VSmaJK1acx9Zcwl7TkJs54jfDh6EOP7HzxwI3rXV1xH4hpaozkNuc1GEhMIaErde9gXkkAOHAr3uzeXG_4tFxR_hR9r6EB2XQVxbd_G5XWDwBFQO9XTUbzeLPkPh3CEowHCDlHrsbdyzjnr88ExyfNNe3dvXVeXKoJR36XaH2-pjeQDoi0zeyUAfk86D5JP4SoMl-B77GurG_pLkgwGiIr-UDbHWARw6ktP3Ftp5ghTHfVPCSRv9I8T4DtwIqBponrCB7IA"/>
+<div class="absolute top-4 right-4 bg-white/90 backdrop-blur rounded-full px-3 py-1 font-label-md text-[12px] text-primary">CARIBE</div>
+</div>
+<div class="p-8">
+<h3 class="font-display-md text-2xl mb-3 text-on-surface">Los Roques</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 line-clamp-2">Archipiélago coralino de arenas blancas y aguas turquesas infinitas. Un paraíso para el buceo.</p>
+<a class="font-label-md text-label-md text-primary flex items-center gap-1 hover:underline" href="#">
+                                Ver más <span class="material-symbols-outlined text-sm">open_in_new</span>
+</a>
+</div>
+</div>
+<!-- Roraima -->
+<div class="group cursor-pointer rounded-xl overflow-hidden bg-white shadow-[0px_4px_20px_rgba(0,106,100,0.04)] hover:shadow-[0px_10px_30px_rgba(0,106,100,0.1)] transition-all duration-300">
+<div class="aspect-[16/10] overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A majestic and mystical view of the Mount Roraima tepui in Venezuela, surrounded by a sea of white clouds at dawn. The lighting is soft and ethereal, with cool blue and grey tones dominating the rugged rock formations. The composition conveys a sense of ancient history and natural grandeur, aligned with a sophisticated editorial travel photography style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkkH2OcVHShth86VefJe_oz2GMfXbL0LY964oHfqC3hyrGWHOtoQ93o5WgbZH6jzbZCV8_v6C0yiLu26TI66pdTfD6Bm1w6UO7UaxNOKVgkeFmiht20NBkrgxrTuuhZjR0FjU-7G_pxajWDC7KfyzfI0ADwWlos0Vk12puTSbcCncfUhec9SBRJN4pr4NEUsqZFILSjD1Tgp89SyI2qduSFREreDE0GS1v36MapFvYow8WsU222kz2VBAqzJxQFpKNTpHwljZ7e4g"/>
+<div class="absolute top-4 right-4 bg-white/90 backdrop-blur rounded-full px-3 py-1 font-label-md text-[12px] text-primary">SELVA</div>
+</div>
+<div class="p-8">
+<h3 class="font-display-md text-2xl mb-3 text-on-surface">Monte Roraima</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 line-clamp-2">El tepuy más famoso de la Gran Sabana. Una formación milenaria envuelta en nubes y misterio.</p>
+<a class="font-label-md text-label-md text-primary flex items-center gap-1 hover:underline" href="#">
+                                Ver más <span class="material-symbols-outlined text-sm">open_in_new</span>
+</a>
+</div>
+</div>
+<!-- Morrocoy -->
+<div class="group cursor-pointer rounded-xl overflow-hidden bg-white shadow-[0px_4px_20px_rgba(0,106,100,0.04)] hover:shadow-[0px_10px_30px_rgba(0,106,100,0.1)] transition-all duration-300">
+<div class="aspect-[16/10] overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A paradisiacal scene of Morrocoy National Park in Venezuela, featuring small mangrove islands surrounded by shallow, transparent emerald waters. People are enjoying the calm sea under a bright, clear tropical sky. The visual style is high-fidelity and inviting, using a warm and saturated color palette that highlights the natural beauty of the Venezuelan coast." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCu2h-owRJ0E6CepEx_JiimXGDdOdEWQ97nt15C54zgsdQbMleXMV6UIWgb8zkaz21tXwhNAbO5rLmKhswOzXsCBGyJMLeeQCU0FnLDxJYQBsAcdt8kbkJYwaYNm__FmVsHI0-XlOa7fiLNSAJ5M3UExPp_X11_rXtaPfK3APCPkcsjqlmByGpdKyxb0yQiKx-Ta-pufkWqdcFl5hoJ4lwp63iFPaUcpfGoPy2JTMepAhrR3fORpIrhzqf23QtVtShtP0uMQSnrrmo"/>
+<div class="absolute top-4 right-4 bg-white/90 backdrop-blur rounded-full px-3 py-1 font-label-md text-[12px] text-primary">ISLAS</div>
+</div>
+<div class="p-8">
+<h3 class="font-display-md text-2xl mb-3 text-on-surface">Cayo Sombrero</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 line-clamp-2">Parque Nacional Morrocoy, donde los manglares y cayos crean un refugio de paz y naturaleza.</p>
+<a class="font-label-md text-label-md text-primary flex items-center gap-1 hover:underline" href="#">
+                                Ver más <span class="material-symbols-outlined text-sm">open_in_new</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Experiences Section -->
+<section class="py-24 bg-surface-container-low overflow-hidden">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">Experiencias Inolvidables</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mx-auto">Más que destinos, ofrecemos momentos que transforman. Diseña tu viaje según tu espíritu aventurero.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="flex flex-col items-center text-center p-8 bg-white rounded-2xl border border-outline-variant/20 hover:border-primary/30 transition-colors">
+<div class="w-16 h-16 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container mb-6">
+<span class="material-symbols-outlined text-3xl">landscape</span>
+</div>
+<h4 class="font-display-md text-xl mb-3">Aventura</h4>
+<p class="font-body-md text-on-surface-variant">Escalada, trekking y exploraciones extremas en los parajes más recónditos de la Gran Sabana.</p>
+</div>
+<div class="flex flex-col items-center text-center p-8 bg-white rounded-2xl border border-outline-variant/20 hover:border-primary/30 transition-colors">
+<div class="w-16 h-16 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container mb-6">
+<span class="material-symbols-outlined text-3xl">spa</span>
+</div>
+<h4 class="font-display-md text-xl mb-3">Relajación</h4>
+<p class="font-body-md text-on-surface-variant">Desconéctate en resorts de lujo frente al mar Caribe o posadas boutique en las montañas de Mérida.</p>
+</div>
+<div class="flex flex-col items-center text-center p-8 bg-white rounded-2xl border border-outline-variant/20 hover:border-primary/30 transition-colors">
+<div class="w-16 h-16 rounded-full bg-tertiary-container/20 flex items-center justify-center text-tertiary mb-6">
+<span class="material-symbols-outlined text-3xl">restaurant</span>
+</div>
+<h4 class="font-display-md text-xl mb-3">Gastronomía</h4>
+<p class="font-body-md text-on-surface-variant">Un viaje sensorial a través de sabores autóctonos, desde el cacao premium hasta la cocina de autor.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- About Section - Asymmetric Layout -->
+<section class="py-24 bg-background px-margin-desktop overflow-hidden">
+<div class="max-w-container-max mx-auto flex flex-col md:flex-row items-center gap-16">
+<div class="w-full md:w-1/2 relative">
+<div class="relative z-10 rounded-2xl overflow-hidden shadow-2xl">
+<img class="w-full h-[600px] object-cover" data-alt="A lush and diverse landscape showing the rich biodiversity of the Venezuelan jungle, with exotic tropical plants, vibrant flowers, and a colorful macaw parrot in the foreground. The lighting is soft and diffused through the forest canopy, creating a serene and life-filled atmosphere. The visual style is premium nature photography, highlighting the intricate details and vibrant colors of the Amazon rainforest." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAedF6ixjnC0TnVttsAApEYdqQv5mW1OLBDfmXwqY8YA4OGOSHU2D2buwvJADFD3sqkyw18Ul2jdyWEBTX1Qb_Qcy0nmdpXL29ji4-l-WIrE4raoipEE1Tzi4paAuM6LFwvrj2j6e-RbwsMHlMHTv5yWbv0wcEmKynbZiKr-zVrGvB3M6XOs3nseMJcHUfS-I_cRoCwVsZxSyFSjVdB6CufxE2cxep_8TFeejZUlIlbRWLMczeT7IkGYRzXd-Ep_ZlxHqltQFBmRc"/>
+</div>
+<div class="absolute -bottom-6 -right-6 w-64 h-64 bg-primary-container rounded-2xl -z-0 opacity-20"></div>
+<div class="absolute -top-6 -left-6 w-32 h-32 bg-secondary-container rounded-full -z-0 opacity-30"></div>
+</div>
+<div class="w-full md:w-1/2 space-y-8">
+<h2 class="font-headline-lg text-headline-lg text-primary">Un Santuario de Biodiversidad</h2>
+<p class="font-body-lg text-body-lg text-on-surface leading-relaxed">
+                        Venezuela es uno de los 17 países megadiversos del mundo. Desde las cumbres nevadas de los Andes hasta la inmensidad del Delta del Orinoco, nuestra tierra alberga ecosistemas únicos que han permanecido inalterados por milenios.
+                    </p>
+<p class="font-body-md text-on-surface-variant">
+                        Comprometidos con el turismo sostenible, buscamos preservar la herencia natural de la Tierra de Gracia para las futuras generaciones, permitiendo que el viajero moderno conecte con la esencia más pura de la vida.
+                    </p>
+<div class="grid grid-cols-2 gap-8 pt-4">
+<div>
+<div class="text-display-md text-primary font-bold">43</div>
+<div class="font-label-md text-on-surface-variant uppercase">Parques Nacionales</div>
+</div>
+<div>
+<div class="text-display-md text-primary font-bold">1400+</div>
+<div class="font-label-md text-on-surface-variant uppercase">Especies de Aves</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter Section -->
+<section class="py-24 px-margin-desktop">
+<div class="max-w-container-max mx-auto">
+<div class="bg-primary rounded-3xl p-12 md:p-20 text-on-primary flex flex-col md:flex-row items-center justify-between gap-12 relative overflow-hidden">
+<div class="absolute top-0 right-0 w-96 h-96 bg-white/10 rounded-full -translate-y-1/2 translate-x-1/4 blur-3xl"></div>
+<div class="relative z-10 max-w-xl">
+<h2 class="font-headline-lg text-headline-lg mb-4">Prepárate para la aventura</h2>
+<p class="font-body-md opacity-80">Recibe guías exclusivas, ofertas de temporada y relatos de viajeros directamente en tu correo.</p>
+</div>
+<div class="relative z-10 w-full md:w-auto">
+<form class="flex flex-col sm:flex-row gap-4">
+<input class="bg-white/10 border border-white/20 rounded-full px-8 py-4 w-full sm:w-80 text-white placeholder:text-white/60 focus:bg-white/20 focus:ring-2 focus:ring-primary-fixed-dim transition-all" placeholder="Tu correo electrónico" type="email"/>
+<button class="bg-white text-primary px-8 py-4 rounded-full font-label-md text-label-md hover:bg-primary-fixed transition-colors whitespace-nowrap" type="submit">Suscribirse</button>
+</form>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full pt-20 pb-10 bg-surface-container-highest dark:bg-surface-container-low">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop max-w-container-max mx-auto mb-16">
+<div class="col-span-1 md:col-span-1">
+<div class="font-display-md text-display-md text-primary font-bold mb-6">VENEZUELA</div>
+<p class="font-body-md text-on-surface-variant">Descubriendo la esencia de la Tierra de Gracia para el mundo.</p>
+</div>
+<div>
+<h5 class="font-label-md text-primary mb-6 uppercase tracking-widest">Navegación</h5>
+<ul class="space-y-4 font-body-md">
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Destinos</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Experiencias</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Planificar</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Blog de Viajes</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-label-md text-primary mb-6 uppercase tracking-widest">Legal</h5>
+<ul class="space-y-4 font-body-md">
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Contact Us</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Terms of Service</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Newsletter</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-label-md text-primary mb-6 uppercase tracking-widest">Síguenos</h5>
+<div class="flex space-x-4">
+<a class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-lg">public</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-lg">camera</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-lg">share</span>
+</a>
+</div>
+</div>
+</div>
+<div class="border-t border-outline-variant/30 pt-10 px-margin-desktop max-w-container-max mx-auto text-center font-body-md text-on-surface-variant">
+<p>© 2024 Ministerio de Turismo de Venezuela. All rights reserved.</p>
+</div>
+</footer>
+<script>
+        // Smooth reveal on scroll interaction
+        document.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = {
+                threshold: 0.1
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('opacity-100', 'translate-y-0');
+                        entry.target.classList.remove('opacity-0', 'translate-y-10');
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('section').forEach(section => {
+                section.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10');
+                observer.observe(section);
+            });
+        });
+
+        // Navbar interaction on scroll
+        const nav = document.querySelector('nav');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                nav.classList.add('h-16', 'bg-white/95', 'shadow-md');
+                nav.classList.remove('h-20', 'bg-surface/80');
+            } else {
+                nav.classList.add('h-20', 'bg-surface/80');
+                nav.classList.remove('h-16', 'bg-white/95', 'shadow-md');
+            }
+        });
+    </script>
+</body></html>
